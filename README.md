@@ -13,13 +13,15 @@ That question connects my research in financial engineering, portfolio optimizat
 
 ## Research Focus
 
-| Area | Questions I explore |
-| --- | --- |
-| Investment Strategy & Advisory | How do valuation assumptions and liquidity constraints affect an investment decision? |
-| Portfolio Optimization & Risk Management | How stable are portfolio weights when return estimates change? |
-| Financial Engineering | How do different measures of tail risk influence asset selection? |
-| AI & Machine Learning | Do more accurate forecasts lead to better portfolio performance on unseen data? |
-| Digital Assets | How do risk, return, and fund selection criteria shape cryptocurrency portfolios? |
+- **Investment Strategy & Advisory** — How do valuation assumptions and liquidity constraints affect an investment decision?
+
+- **Portfolio Optimization & Risk Management** — How stable are portfolio weights when return estimates change?
+
+- **Financial Engineering** — How do different measures of tail risk influence asset selection?
+
+- **AI & Machine Learning** — Do more accurate forecasts lead to better portfolio performance on unseen data?
+
+- **Digital Assets** — How do risk, return, and fund selection criteria shape cryptocurrency portfolios?
 
 ## Technical Skills
 
