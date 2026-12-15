@@ -33,17 +33,52 @@ That question connects my research in financial engineering, portfolio optimizat
 
 ## Personal Philosophy
 
-Before committing to an investment thesis, I want to know which assumption matters most and what evidence would change my mind.
-
 ```python
-class InvestmentThesis:
-    def __init__(self, idea: str):
-        self.idea = idea
+class MostafaShabani(Human):
 
-    def review(self) -> tuple[str, ...]:
-        return (
-            f"What must be true for {self.idea} to work?",
-            "Which assumption has the greatest impact on downside risk?",
-            "What evidence would make me reconsider?",
-        )
+    name = "Mostafa Shabani"
+
+    roles = [
+        "Investment Strategist",
+        "Investment Advisor",
+        "Quantitative Financial Analyst",
+        "Researcher"
+    ]
+
+    education = {
+        "MSc": "Financial Engineering",
+        "BSc": "Industrial Engineering"
+    }
+
+    expertise = {
+        "Finance": "Portfolio Optimization",
+        "Investment": "Asset Allocation & Valuation",
+        "Risk": "Quantitative Risk Management",
+        "AI": "Machine Learning & Deep Learning",
+        "Strategy": "Corporate Development",
+        "Research": "Data-Driven Decision Making"
+    }
+
+    tools = [
+        "Python", "R", "SQL", "MATLAB",
+        "GAMS", "Bloomberg", "Power BI"
+    ]
+
+    philosophy = {
+        "uncertainty": "Model it",
+        "risk": "Manage it",
+        "opportunity": "Identify it",
+        "knowledge": "Compound it"
+    }
+
+    def life_cycle(self):
+        while self.alive():
+            self.learn()
+            self.research()
+            self.analyze()
+            self.optimize()
+            self.create_value()
+
+    def mission(self):
+        return "Turning uncertainty into opportunity."
 ```
