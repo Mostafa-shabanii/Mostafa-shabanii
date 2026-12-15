@@ -8,31 +8,30 @@
 
 ## Investment Strategy & Quantitative Finance
 
-I study how errors in return forecasts affect portfolio decisions. A small change in expected returns can lead a mean–variance optimizer to shift capital sharply between assets. My research examines when those shifts are justified and how to build portfolios that remain stable out of sample.
+**When a return forecast changes, how much should a portfolio change with it?**
 
-My approach to investment analysis combines discounted cash flow and relative valuation with macroeconomic analysis. At the portfolio level, I examine how changes in those assumptions affect asset weights and downside risk.
+I study how uncertainty in expected returns shapes asset allocation. My research connects financial engineering and machine learning to two investment decisions — how much capital to allocate to each asset and which risks to accept in the process.
 
-## Research & Methods
+## Research Focus
 
-### Portfolio Optimization & Financial Engineering
+**Valuation & investment strategy**  
+I use discounted cash flow models and peer comparisons to assess how much of an investment thesis depends on assumptions about growth, margins, and the cost of capital.
 
-I study robust asset allocation under uncertain inputs, with a focus on mean–CVaR optimization, credibility theory, and fuzzy models. I use Conditional Value at Risk (CVaR) and Entropic Value at Risk (EVaR) to examine how the choice of risk measure affects portfolio construction.
+**Return forecasting & portfolio stability**  
+I use LSTM networks to forecast returns, then track how forecast errors affect mean–variance portfolio weights. I evaluate whether gains in predictive accuracy translate into more stable allocations on unseen data.
 
-### Machine Learning for Financial Time Series
+**Portfolio construction & downside risk**  
+I examine how asset selection changes when an optimizer accounts for losses in the tail of the return distribution. My work combines robust optimization and credibility theory with risk measures such as Conditional Value at Risk (CVaR) and Entropic Value at Risk (EVaR).
 
-I use long short-term memory (LSTM) networks to forecast returns and examine how prediction errors propagate through portfolio optimization. I evaluate forecasts on two dimensions — their accuracy on unseen data and the stability of the resulting portfolio weights.
-
-### Fund Selection & Digital Assets
-
-I use multi-criteria decision analysis to compare funds across competing objectives. My research applies DEMATEL, ANP, and VIKOR to cryptocurrency fund selection and an augmented WASPAS method to evaluate funds of funds using risk-adjusted performance measures.
+**Fund selection & digital assets**  
+I study how the relationships between selection criteria affect cryptocurrency fund rankings. For funds of funds, I combine several risk-adjusted performance measures to compare investment efficiency.
 
 ## Technical Toolkit
 
-- **Programming & data analysis** — Python, R, SQL, VBA, pandas, NumPy
-- **Machine learning** — TensorFlow, Keras, scikit-learn
-- **Mathematical optimization** — GAMS, MATLAB Optimization Toolbox
-- **Financial data** — Bloomberg Terminal, Refinitiv Eikon, S&P Capital IQ
-- **Data visualization** — Power BI, Tableau
+- **Modeling & optimization** — Python, R, MATLAB, GAMS
+- **Data analysis & machine learning** — SQL, NumPy, pandas, scikit-learn, TensorFlow, Keras
+- **Financial research** — Bloomberg Terminal, Refinitiv Eikon, S&P Capital IQ
+- **Reporting & visualization** — VBA, Power BI, Tableau
 
 ## Personal Philosophy
 
