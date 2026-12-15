@@ -1,35 +1,38 @@
 <h1 align="center">Mostafa Shabani</h1>
 <p align="center"><strong>Turning Uncertainty into Opportunity</strong></p>
 <p align="center">
+  <a href="https://mostafashabani.pages.dev/">Personal Website</a> &nbsp;·&nbsp;
   <a href="https://scholar.google.com/citations?user=uxrm3QoAAAAJ&amp;hl=en">Google Scholar</a> &nbsp;·&nbsp;
   <a href="https://www.researchgate.net/profile/Mostafa-Shabani-9">ResearchGate</a>
 </p>
 
 ## Investment Strategy & Quantitative Finance
 
-**How much should a portfolio change when a forecast changes?**
+I study how errors in return forecasts affect portfolio decisions. A small change in expected returns can lead a mean–variance optimizer to shift capital sharply between assets. My research examines when those shifts are justified and how to build portfolios that remain stable out of sample.
 
-That question connects my research in financial engineering, portfolio optimization, and machine learning. I study how errors in expected returns affect asset allocation and how investors can account for downside risk when forecasts prove unreliable.
+My approach to investment analysis combines discounted cash flow and relative valuation with macroeconomic analysis. At the portfolio level, I examine how changes in those assumptions affect asset weights and downside risk.
 
-## Research Focus
+## Research & Methods
 
-- **Investment Strategy & Advisory** — How do valuation assumptions and liquidity constraints affect an investment decision?
+### Portfolio Optimization & Financial Engineering
 
-- **Portfolio Optimization & Risk Management** — How stable are portfolio weights when return estimates change?
+I study robust asset allocation under uncertain inputs, with a focus on mean–CVaR optimization, credibility theory, and fuzzy models. I use Conditional Value at Risk (CVaR) and Entropic Value at Risk (EVaR) to examine how the choice of risk measure affects portfolio construction.
 
-- **Financial Engineering** — How do different measures of tail risk influence asset selection?
+### Machine Learning for Financial Time Series
 
-- **AI & Machine Learning** — Do more accurate forecasts lead to better portfolio performance on unseen data?
+I use long short-term memory (LSTM) networks to forecast returns and examine how prediction errors propagate through portfolio optimization. I evaluate forecasts on two dimensions — their accuracy on unseen data and the stability of the resulting portfolio weights.
 
-- **Digital Assets** — How do risk, return, and fund selection criteria shape cryptocurrency portfolios?
+### Fund Selection & Digital Assets
 
-## Technical Skills
+I use multi-criteria decision analysis to compare funds across competing objectives. My research applies DEMATEL, ANP, and VIKOR to cryptocurrency fund selection and an augmented WASPAS method to evaluate funds of funds using risk-adjusted performance measures.
 
-- **Programming & data** — Python, R, SQL, VBA, pandas, NumPy
-- **Machine learning** — scikit-learn, TensorFlow, Keras
-- **Optimization** — GAMS, MATLAB Optimization Toolbox
+## Technical Toolkit
+
+- **Programming & data analysis** — Python, R, SQL, VBA, pandas, NumPy
+- **Machine learning** — TensorFlow, Keras, scikit-learn
+- **Mathematical optimization** — GAMS, MATLAB Optimization Toolbox
 - **Financial data** — Bloomberg Terminal, Refinitiv Eikon, S&P Capital IQ
-- **Visualization** — Power BI, Tableau
+- **Data visualization** — Power BI, Tableau
 
 ## Personal Philosophy
 
